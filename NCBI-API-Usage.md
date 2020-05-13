@@ -56,11 +56,4 @@ entrez_summary(db="gds", id=r_search$ids)$accession
 
 ### Finding SRA SRP ID associated with a BioProject
 
-```r
-r_search <- entrez_search(db="bioproject", term="PRJNA429917[PRJA]")
-```
-
-```r
-entrez_summary(db="bioproject", id=r_search$ids)$accession
-[1] "GSE109171"
-```
+???
