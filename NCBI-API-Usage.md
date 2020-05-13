@@ -43,12 +43,24 @@ get.gse.bioproject <- function(gse) {
 [1] "PRJNA552370"
 ```
 
-And the reverse search:
+### Finding GEO GSE ID associated with a BioProject
+
 ```r
 r_search <- entrez_search(db="gds", term="PRJNA429917[ACCN]")
 ```
 
 ```r
 entrez_summary(db="gds", id=r_search$ids)$accession
+[1] "GSE109171"
+```
+
+### Finding SRA SRP ID associated with a BioProject
+
+```r
+r_search <- entrez_search(db="bioproject", term="PRJNA429917[PRJA]")
+```
+
+```r
+entrez_summary(db="bioproject", id=r_search$ids)$accession
 [1] "GSE109171"
 ```
